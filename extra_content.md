@@ -1,4 +1,5 @@
-This is a bunch of meaningless filler and I'm <strong onclick="spawnFire(event)" style="cursor: pointer;">cooked</strong> for CSE-123 next quarter
+This is a bunch of meaningless filler and I'm <strong onclick="spawnFire(event)" style="cursor: pointer;">cooked</strong> for CSE-123 next quarter D:
+(click the bold)
 
 ![La Jolla](./images/IMG_5321.JPEG)
 
